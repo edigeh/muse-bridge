@@ -1,0 +1,62 @@
+{
+  "name": "muse-bridge",
+  "version": "1.0.0",
+  "description": "CLI, MCP server and Node library for Muse AI VMs over the Noise XX + Protobuf RPC protocol",
+  "keywords": [
+    "muse-ai",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "noise-protocol",
+    "protobuf",
+    "rpc",
+    "cli",
+    "ai-agents",
+    "video"
+  ],
+  "homepage": "https://github.com/edigeh/muse-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/edigeh/muse-bridge/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edigeh/muse-bridge.git"
+  },
+  "license": "MIT",
+  "author": "edigeh (https://github.com/edigeh)",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./noise": "./src/noise.mjs",
+    "./protobuf": "./src/protobuf.mjs",
+    "./auth": "./src/auth.mjs",
+    "./reply-matcher": "./src/reply_matcher.mjs",
+    "./rpc": "./src/rpc.mjs",
+    "./pipeline": "./src/pipeline.mjs",
+    "./operations": "./src/operations.mjs",
+    "./cli": "./src/cli.mjs",
+    "./mcp": "./src/mcp.mjs"
+  },
+  "bin": {
+    "muse-bridge": "./bin/muse-bridge.mjs",
+    "muse-bridge-mcp": "./bin/muse-bridge-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "vm-skill/",
+    "ARCHITECTURE.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "doctor": "node bin/muse-bridge.mjs doctor",
+    "install-skill": "node bin/muse-bridge.mjs install-skill"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
